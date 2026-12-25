@@ -1,0 +1,229 @@
+{
+  "scholarships": [
+    {
+      "name": "Beasiswa Unggulan",
+      "provider": "Kemendikbud",
+      "benefit_rp": 2500000,
+      "prestige": 3,
+      "competition": 5,
+      "days_left": 20,
+      "eligibility": {
+        "min_gpa": 3.5,
+        "max_income_juta": 8,
+        "levels": [
+          "S1"
+        ],
+        "fields": [
+          "*"
+        ],
+        "min_semester": 2,
+        "max_semester": 8,
+        "min_english": 0
+      },
+      "benefits": "UKT + biaya hidup"
+    },
+    {
+      "name": "Beasiswa Bank Indonesia",
+      "provider": "Bank Indonesia",
+      "benefit_rp": 1500000,
+      "prestige": 3,
+      "competition": 4,
+      "days_left": 30,
+      "eligibility": {
+        "min_gpa": 3.25,
+        "max_income_juta": 10,
+        "levels": [
+          "S1"
+        ],
+        "fields": [
+          "*"
+        ],
+        "min_semester": 2,
+        "max_semester": 8,
+        "min_english": 0
+      },
+      "benefits": "Biaya hidup bulanan"
+    },
+    {
+      "name": "Beasiswa Djarum Plus",
+      "provider": "Djarum Foundation",
+      "benefit_rp": 1000000,
+      "prestige": 3,
+      "competition": 4,
+      "days_left": 45,
+      "eligibility": {
+        "min_gpa": 3.0,
+        "max_income_juta": 15,
+        "levels": [
+          "S1"
+        ],
+        "fields": [
+          "*"
+        ],
+        "min_semester": 4,
+        "max_semester": 6,
+        "min_english": 450
+      },
+      "benefits": "Biaya kuliah + soft skill"
+    },
+    {
+      "name": "Beasiswa Sampoerna",
+      "provider": "Sampoerna Foundation",
+      "benefit_rp": 3000000,
+      "prestige": 4,
+      "competition": 5,
+      "days_left": 15,
+      "eligibility": {
+        "min_gpa": 3.4,
+        "max_income_juta": 6,
+        "levels": [
+          "S1"
+        ],
+        "fields": [
+          "*"
+        ],
+        "min_semester": 1,
+        "max_semester": 8,
+        "min_english": 500
+      },
+      "benefits": "Biaya kuliah penuh + living cost"
+    },
+    {
+      "name": "Beasiswa Tanoto",
+      "provider": "Tanoto Foundation",
+      "benefit_rp": 2600000,
+      "prestige": 4,
+      "competition": 5,
+      "days_left": 25,
+      "eligibility": {
+        "min_gpa": 3.6,
+        "max_income_juta": 7,
+        "levels": [
+          "S1"
+        ],
+        "fields": [
+          "*"
+        ],
+        "min_semester": 2,
+        "max_semester": 8,
+        "min_english": 500
+      },
+      "benefits": "UKT + living cost + kepemimpinan"
+    },
+    {
+      "name": "Beasiswa Penelitian Sains",
+      "provider": "BRIN",
+      "benefit_rp": 2000000,
+      "prestige": 4,
+      "competition": 3,
+      "days_left": 60,
+      "eligibility": {
+        "min_gpa": 3.3,
+        "max_income_juta": 999,
+        "levels": [
+          "S1"
+        ],
+        "fields": [
+          "Informatika",
+          "Statistika"
+        ],
+        "min_semester": 4,
+        "max_semester": 8,
+        "min_english": 500
+      },
+      "benefits": "Magang riset + gaji"
+    },
+    {
+      "name": "Beasiswa Literasi Digital",
+      "provider": "Yayasan Digital",
+      "benefit_rp": 1800000,
+      "prestige": 2,
+      "competition": 2,
+      "days_left": 40,
+      "eligibility": {
+        "min_gpa": 3.0,
+        "max_income_juta": 12,
+        "levels": [
+          "S1"
+        ],
+        "fields": [
+          "Informatika",
+          "Statistika",
+          "Manajemen"
+        ],
+        "min_semester": 2,
+        "max_semester": 8,
+        "min_english": 400
+      },
+      "benefits": "Kursus + sertifikasi + uang saku"
+    },
+    {
+      "name": "Beasiswa Prestasi Daerah",
+      "provider": "Pemprov DKI",
+      "benefit_rp": 1200000,
+      "prestige": 2,
+      "competition": 2,
+      "days_left": 70,
+      "eligibility": {
+        "min_gpa": 3.0,
+        "max_income_juta": 9,
+        "levels": [
+          "S1"
+        ],
+        "fields": [
+          "*"
+        ],
+        "min_semester": 1,
+        "max_semester": 8,
+        "min_english": 0
+      },
+      "benefits": "Biaya kuliah"
+    },
+    {
+      "name": "Beasiswa Kewirausahaan",
+      "provider": "Kadin",
+      "benefit_rp": 2200000,
+      "prestige": 3,
+      "competition": 3,
+      "days_left": 35,
+      "eligibility": {
+        "min_gpa": 2.9,
+        "max_income_juta": 20,
+        "levels": [
+          "S1"
+        ],
+        "fields": [
+          "Manajemen",
+          "Akuntansi",
+          "Informatika"
+        ],
+        "min_semester": 3,
+        "max_semester": 8,
+        "min_english": 0
+      },
+      "benefits": "Modal usaha + mentoring"
+    },
+    {
+      "name": "Beasiswa Global Leaders",
+      "provider": "Konsorsium Internasional",
+      "benefit_rp": 5000000,
+      "prestige": 5,
+      "competition": 5,
+      "days_left": 10,
+      "eligibility": {
+        "min_gpa": 3.7,
+        "max_income_juta": 15,
+        "levels": [
+          "S1"
+        ],
+        "fields": [
+          "*"
+        ],
+        "min_semester": 5,
+        "max_semester": 8,
+        "min_english": 600
+      },
+      "benefits": "Pertukaran pelajar + biaya hidup"
+    }
+  ]
+}
